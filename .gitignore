@@ -1,0 +1,41 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+.venv/
+venv/
+env/
+staticfiles/
+
+# Node / Vite
+node_modules/
+frontend/dist/
+dist/
+*.log
+npm-debug.log*
+
+# Runtime artifacts & backups
+logs/
+backups/
+data/
+.pids/
+*.pid
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Quarantined placeholder paths (replaced by deploy/backup_sqlite.py & run-*.ps1)
+deploy/windows/backup-sqlite.ps1
+deploy/windows/install-autostart.ps1

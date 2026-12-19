@@ -1,0 +1,4 @@
+# Deployment-only WSGI servers (NOT imported by application code).
+# Linux VM deployments use gunicorn; Windows deployments use waitress.
+gunicorn>=22.0; sys_platform != "win32"
+waitress>=3.0; sys_platform == "win32"
